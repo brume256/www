@@ -3,6 +3,7 @@ import { AnchorChip } from "@/libs/anchors/mod.tsx";
 import { Lang } from "@/libs/lang/mod.ts";
 import { useLinkWithCoords, usePathContext } from "@hazae41/chemin";
 import { PathWindow } from "@hazae41/modal";
+import { NotClient } from "@hazae41/react-client-context";
 import React, { Fragment, useEffect, useState } from "react";
 import * as ascii from "./ascii/mod.ts";
 
@@ -39,6 +40,17 @@ export function App() {
   }, [])
 
   return <Fragment>
+    <NotClient>
+      <div className="hidden">
+        <AppsWindow />
+      </div>
+      <div className="hidden">
+        <SocialsWindow />
+      </div>
+      <div className="hidden">
+        <TokensWindow />
+      </div>
+    </NotClient>
     <After delay={300}>
       {path.url.pathname === apps.rel.pathname &&
         <PathWindow>

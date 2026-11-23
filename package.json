@@ -17,7 +17,7 @@
     "@hazae41/immutable": "^2.1.5",
     "@hazae41/labase": "^1.1.5",
     "@hazae41/modal": "^1.0.3",
-    "@hazae41/react-client-context": "^1.0.2",
+    "@hazae41/react-client-context": "^1.0.3",
     "@hazae41/request-idle-callback-polyfill": "^1.0.0",
     "@hazae41/rewind": "^2.3.14",
     "@hazae41/symbol-dispose-polyfill": "^1.1.2",
