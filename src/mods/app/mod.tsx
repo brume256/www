@@ -167,7 +167,7 @@ export function TokensWindow() {
         icon="/assets/pumpfun.png"
         title="Series A 🔥"
         subtitle="Pumpfun • Solana • December 2026"
-        href="https://presale.brume.tech/" />
+        href="https://pump.fun/coin/6rSz9pv4bBiNKu8vp6o53SLH6mcLkNhoTHUgVHrZpump" />
       <AnchorRow
         icon="/assets/uniswap.png"
         title="Seed"
