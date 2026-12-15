@@ -164,15 +164,14 @@ export function TokensWindow() {
     <div className="h-6" />
     <div className="flex flex-col gap-4">
       <AnchorRow
-        icon="/assets/pumpfun.png"
-        title="$BRUME on Solana"
-        subtitle="Pumpfun • Solana • December 2026"
-        href="https://pump.fun/coin/6rSz9pv4bBiNKu8vp6o53SLH6mcLkNhoTHUgVHrZpump" />
-      <AnchorRow
         icon="/assets/uniswap.png"
         title="$BRUME on Ethereum"
         subtitle="Uniswap • Ethereum • October 2024"
         href="https://dexscreener.com/ethereum/0xD0EbFe04Adb5Ef449Ec5874e450810501DC53ED5" />
+      <AnchorRow disabled
+        icon="/assets/pumpfun.png"
+        title="$BRUME on Solana"
+        subtitle="Coming soon" />
     </div>
     <div className="h-6" />
     <h1 className="text-xl font-medium">
@@ -184,6 +183,11 @@ export function TokensWindow() {
     </div>
     <div className="h-6" />
     <div className="flex flex-col gap-4">
+      <AnchorRow
+        icon="/assets/pumpfun.png"
+        title="Pumpfun III"
+        subtitle="Pumpfun • Solana • December 2026"
+        href="https://pump.fun/coin/6rSz9pv4bBiNKu8vp6o53SLH6mcLkNhoTHUgVHrZpump" />
       <AnchorRow
         icon="/assets/pumpfun.png"
         title="Pumpfun II"
