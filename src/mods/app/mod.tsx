@@ -169,7 +169,7 @@ export function TokensWindow() {
         subtitle="Uniswap • Ethereum • October 2024"
         href="https://dexscreener.com/ethereum/0xD0EbFe04Adb5Ef449Ec5874e450810501DC53ED5" />
       <AnchorRow disabled
-        icon="/assets/pumpfun.png"
+        icon="/assets/raydium.svg"
         title="$BRUME on Solana"
         subtitle="Coming soon" />
     </div>
